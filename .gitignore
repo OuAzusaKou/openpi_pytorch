@@ -1,0 +1,16 @@
+*.pkl
+*.png
+*.mp4
+*.txt
+*.jpg
+lightning_logs/
+assets/
+*.out
+bridgedata.py
+*.yaml
+*.json
+.venv
+pi0_base
+pi0_base_model
+*.tar.gz
+__pycache__/
